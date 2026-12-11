@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Forecasting System</title>
+
+    <!-- Stylesheets: dashboard.css is loaded last -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+        <div class="logo-area">
+            <div class="logo-icon">☀️</div>
+            <div>
+                <h2>Weather<span>Cast</span></h2>
+                <small>YOUR DAILY WEATHER GUIDE</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="history.html">Search History</a>
+            <button id="logoutBtn" type="button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome and Search -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO YOUR WEATHER DASHBOARD</p>
+
+                <h1>Discover the Weather<br>
+                    <span>Around You</span>
+                </h1>
+
+                <p class="hero-description">
+                    Get real-time weather updates and a five-day forecast
+                    for cities across India.
+                </p>
+
+                <form id="weatherForm" class="search-form">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Search any Indian city..."
+                        required
+                    >
+
+                    <button type="submit" class="btn">
+                        Search Weather
+                    </button>
+                </form>
+
+                <p id="weatherMessage"></p>
+            </div>
+
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="sun">☀️</div>
+                <div class="cloud cloud-one">☁️</div>
+                <div class="cloud cloud-two">☁️</div>
+            </div>
+        </section>
+
+        <!-- Current Weather -->
+        <section id="currentWeather" class="weather-card hidden">
+
+            <div class="current-heading">
+                <div>
+                    <p class="section-label">CURRENT WEATHER</p>
+                    <h2 id="cityName">City Name</h2>
+                </div>
+
+                <span class="live-label">
+                    <span class="live-dot"></span> LIVE WEATHER
+                </span>
+            </div>
+
+            <div class="current-main">
+                <div id="weatherIcon" class="weather-emoji">🌤️</div>
+
+                <div class="temperature-area">
+                    <h1 id="temperature">--°C</h1>
+                    <p id="description">Weather condition</p>
+                </div>
+            </div>
+
+            <div class="weather-stats">
+
+                <div class="stat-box">
+                    <div class="stat-icon">🌡️</div>
+                    <div>
+                        <p>Feels Like</p>
+                        <h3 id="feelsLike">--°C</h3>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-icon">💧</div>
+                    <div>
+                        <p>Humidity</p>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <div class="stat-icon">💨</div>
+                    <div>
+                        <p>Wind Speed</p>
+                        <h3 id="windSpeed">-- km/h</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Forecast -->
+        <section class="forecast-section">
+
+            <div class="forecast-heading">
+                <div>
+                    <p class="section-label">PLAN AHEAD</p>
+                    <h2>5-Day Weather Forecast</h2>
+                    <p>Stay prepared for the days ahead.</p>
+                </div>
+                <div class="forecast-heading-icon">📅</div>
+            </div>
+
+            <div id="forecast" class="forecast-grid">
+                <div class="empty-forecast">
+                    <div>🌤️</div>
+                    <h3>Your forecast is waiting</h3>
+                    <p>Search for a city to see its five-day weather forecast.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>WeatherCast · Your daily weather companion</p>
+            <p>Weather information powered by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+    <script src="js/weather.js"></script>
+
+</body>
+</html>

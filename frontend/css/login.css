@@ -1,0 +1,33 @@
+
+.form-card {
+    max-width: 420px;
+}
+
+.form-card label {
+    display: block;
+    text-align: left;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+}
+
+.form-card input:focus {
+    border-color: #2563eb;
+}
+
+.form-card button {
+    margin-bottom: 15px;
+}
+
+.form-card a {
+    color: #2563eb;
+    text-decoration: none;
+}

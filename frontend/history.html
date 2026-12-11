@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Search History</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        /* History Page */
+        .history-container {
+            max-width: 1200px;
+            margin: 45px auto;
+            padding: 25px;
+        }
+
+        .history-container h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        /* Clear Button */
+        .history-container .btn {
+            background: #0796cc;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .history-container .btn:hover {
+            background: #0875a3;
+            transform: translateY(-2px);
+        }
+
+        /* Message */
+        #historyMessage {
+            margin: 12px 0;
+            font-weight: 500;
+        }
+
+        #historyMessage.success {
+            color: lightgreen;
+        }
+
+        #historyMessage.error {
+            color: #ff7777;
+        }
+
+        /* Table Container */
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 20px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Table */
+        .history-table {
+            width: 100%;
+            min-width: 950px;
+            border-collapse: collapse;
+            color: white;
+        }
+
+        .history-table thead {
+            background: #087eae;
+        }
+
+        .history-table th {
+            padding: 17px 20px;
+            text-align: left;
+            font-size: 15px;
+            white-space: nowrap;
+        }
+
+        .history-table td {
+            padding: 16px 20px;
+            text-align: left;
+            font-size: 14px;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+            white-space: nowrap;
+        }
+
+        .history-table tbody tr {
+            transition: 0.3s;
+        }
+
+        .history-table tbody tr:hover {
+            background: rgba(255,255,255,0.12);
+        }
+
+        .history-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+
+            .history-container {
+                margin: 20px auto;
+                padding: 15px;
+            }
+
+            .history-container h1 {
+                font-size: 25px;
+            }
+
+            .history-table {
+                min-width: 950px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+
+        <h2>☀ Weather Forecast</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+
+    </header>
+
+
+    <!-- Main History Section -->
+    <main class="container history-container">
+
+        <h1>Weather Search History</h1>
+
+        <button id="clearHistoryBtn" class="btn">
+            Clear History
+        </button>
+
+        <p id="historyMessage"></p>
+
+
+        <!-- History Table -->
+        <div class="table-wrap">
+
+            <table class="history-table">
+
+                <thead>
+                    <tr>
+                        <th>City</th>
+                        <th>Temperature</th>
+                        <th>Feels Like</th>
+                        <th>Description</th>
+                        <th>Humidity</th>
+                        <th>Wind Speed</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyBody">
+
+                    <tr>
+                        <td colspan="7">Loading history...</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/history.js"></script>
+
+</body>
+
+</html>

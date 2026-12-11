@@ -1,0 +1,53 @@
+
+@media (max-width: 768px) {
+
+    .topbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .topbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #weatherForm {
+        flex-direction: column;
+    }
+
+    #cityInput {
+        width: 100%;
+    }
+
+    .weather-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .forecast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .welcome-card,
+    .form-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .forecast-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}
